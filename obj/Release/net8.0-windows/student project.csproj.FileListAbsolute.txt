@@ -1,0 +1,18 @@
+C:\Users\Noman Nadeem\source\repos\student project\bin\Release\net8.0-windows\student project.exe
+C:\Users\Noman Nadeem\source\repos\student project\bin\Release\net8.0-windows\student project.deps.json
+C:\Users\Noman Nadeem\source\repos\student project\bin\Release\net8.0-windows\student project.runtimeconfig.json
+C:\Users\Noman Nadeem\source\repos\student project\bin\Release\net8.0-windows\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\bin\Release\net8.0-windows\student project.pdb
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student_project.Form1.resources
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student_project.Form2.resources
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\FormUpdateStudent.resources
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.csproj.GenerateResource.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.AssemblyInfoInputs.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.AssemblyInfo.cs
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.csproj.CoreCompileInputs.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\refint\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.pdb
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\student project.genruntimeconfig.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Release\net8.0-windows\ref\student project.dll

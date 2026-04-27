@@ -1,0 +1,7 @@
+id 08
+name ertuyiu
+phone ghjlk
+address tuyu
+email jk
+semester 4
+GPA 3

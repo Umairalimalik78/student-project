@@ -1,0 +1,7 @@
+id 04
+name heem
+phone 0322
+address abc
+email @gmai.com
+semester 5F
+GPA 3

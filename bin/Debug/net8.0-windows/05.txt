@@ -1,0 +1,7 @@
+id 05
+name hamza
+phone 0333
+address Karachi
+email 123@gmail.com
+semester 1F
+GPA 2.4

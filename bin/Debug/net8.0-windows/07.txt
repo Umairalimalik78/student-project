@@ -1,0 +1,7 @@
+id 07
+name noman
+phone 033
+address DHA karachi
+email noman@gmail.com
+semester 2F
+GPA 2.4

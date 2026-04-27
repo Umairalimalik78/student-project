@@ -1,0 +1,7 @@
+id 01
+name test
+phone 123
+address abc
+email @gmaily.com
+semester 2f
+GPA 4

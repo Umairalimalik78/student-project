@@ -1,0 +1,65 @@
+C:\Users\Noman Nadeem\source\repos\student project\bin\Debug\net8.0-windows\student project.exe
+C:\Users\Noman Nadeem\source\repos\student project\bin\Debug\net8.0-windows\student project.deps.json
+C:\Users\Noman Nadeem\source\repos\student project\bin\Debug\net8.0-windows\student project.runtimeconfig.json
+C:\Users\Noman Nadeem\source\repos\student project\bin\Debug\net8.0-windows\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\bin\Debug\net8.0-windows\student project.pdb
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student_project.Form1.resources
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student_project.Form2.resources
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.csproj.GenerateResource.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.AssemblyInfoInputs.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.AssemblyInfo.cs
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.csproj.CoreCompileInputs.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\refint\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.pdb
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student project.genruntimeconfig.cache
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\ref\student project.dll
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\FormUpdateStudent.resources
+C:\Users\Noman Nadeem\source\repos\student project\obj\Debug\net8.0-windows\student_project.Properties.Resources.resources
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\bin\Debug\net8.0-windows\student project.exe
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\bin\Debug\net8.0-windows\student project.deps.json
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\bin\Debug\net8.0-windows\student project.runtimeconfig.json
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\bin\Debug\net8.0-windows\student project.dll
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\bin\Debug\net8.0-windows\student project.pdb
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student_project.Form1.resources
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student_project.Form2.resources
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\FormUpdateStudent.resources
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student_project.Properties.Resources.resources
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.csproj.GenerateResource.cache
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.AssemblyInfoInputs.cache
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.AssemblyInfo.cs
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.csproj.CoreCompileInputs.cache
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.dll
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\refint\student project.dll
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.pdb
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\student project.genruntimeconfig.cache
+C:\Users\HS LAPTOP\OneDrive\Desktop\student project\obj\Debug\net8.0-windows\ref\student project.dll
+U:\student project\obj\Debug\net8.0-windows\student_project.Form1.resources
+U:\student project\obj\Debug\net8.0-windows\student_project.Form2.resources
+U:\student project\obj\Debug\net8.0-windows\FormUpdateStudent.resources
+U:\student project\obj\Debug\net8.0-windows\student_project.Properties.Resources.resources
+U:\student project\obj\Debug\net8.0-windows\student project.csproj.GenerateResource.cache
+U:\student project\obj\Debug\net8.0-windows\student project.GeneratedMSBuildEditorConfig.editorconfig
+U:\student project\obj\Debug\net8.0-windows\student project.AssemblyInfoInputs.cache
+U:\student project\obj\Debug\net8.0-windows\student project.AssemblyInfo.cs
+U:\student project\obj\Debug\net8.0-windows\student project.csproj.CoreCompileInputs.cache
+U:\student project\bin\Debug\net8.0-windows\student project.exe
+U:\student project\bin\Debug\net8.0-windows\student project.deps.json
+U:\student project\bin\Debug\net8.0-windows\student project.runtimeconfig.json
+U:\student project\bin\Debug\net8.0-windows\student project.dll
+U:\student project\bin\Debug\net8.0-windows\student project.pdb
+U:\student project\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+U:\student project\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+U:\student project\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+U:\student project\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+U:\student project\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+U:\student project\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+U:\student project\obj\Debug\net8.0-windows\student project.csproj.AssemblyReference.cache
+U:\student project\obj\Debug\net8.0-windows\student .43CC44D9.Up2Date
+U:\student project\obj\Debug\net8.0-windows\student project.dll
+U:\student project\obj\Debug\net8.0-windows\refint\student project.dll
+U:\student project\obj\Debug\net8.0-windows\student project.pdb
+U:\student project\obj\Debug\net8.0-windows\student project.genruntimeconfig.cache
+U:\student project\obj\Debug\net8.0-windows\ref\student project.dll

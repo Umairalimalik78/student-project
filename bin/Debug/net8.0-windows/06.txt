@@ -1,0 +1,7 @@
+id 06
+name raif
+phone 03322
+address DHA Karachi
+email abc@gmail.com
+semester 3F
+GPA 3.1

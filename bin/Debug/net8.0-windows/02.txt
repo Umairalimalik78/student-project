@@ -1,0 +1,7 @@
+id 02
+name owais
+phone 00
+address DHA
+email abc@gmail.com
+semester 2F
+GPA 2.8
